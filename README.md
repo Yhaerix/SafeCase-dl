@@ -12,5 +12,5 @@ Get the latest Windows installer from the **[Releases](https://github.com/Yhaeri
 
 ## Security Highlights
 - 100% offline — no cloud sync, telemetry, or outbound network requests
-- Encrypted local vault (Argon2id + authenticated encryption in Rust)
+- Encrypted local vault
 - Auto-lock & automatic clipboard clearing
